@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="GUI Elements Natural Automation Suite">
+    <test name="Natural GUI Flow Test">
+        <classes>
+            <class name="tests.GuiElementsNaturalTest"/>
+        </classes>
+    </test>
+</suite>
