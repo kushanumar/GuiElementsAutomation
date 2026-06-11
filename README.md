@@ -1,4 +1,4 @@
-# GUI Elements Natural Automation Project
+# GUI Elements Automation Project
 
 This is a fresh Selenium Java Maven project for:
 
