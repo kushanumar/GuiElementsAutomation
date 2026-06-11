@@ -19,7 +19,7 @@ public class GuiElementsNaturalTest extends BaseTest {
         page.fillBasicTextFields(
                 "Kumar Shanu",
                 "kumar.shanu@test.com",
-                "9876543210",
+                "0000000000",
                 "Bokaro, Jharkhand, India"
         );
 
