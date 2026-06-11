@@ -57,22 +57,4 @@ Page Object Model class. It contains all locators and methods for form fields, d
 ### GuiElementsNaturalTest.java
 Main TestNG test class. It calls page methods in natural order: left-side/main sections first, then right-side/advanced sections.
 
-## How to Run
 
-### Option 1: Command Line
-
-```bash
-mvn clean test
-```
-
-### Option 2: Eclipse
-
-1. Import project as Maven project.
-2. Right-click `testng.xml`.
-3. Select `Run As -> TestNG Suite`.
-
-## Notes
-
-- If the website changes an advanced component locator, the safe method logs the skipped section and continues.
-- The important form validations remain as TestNG assertions.
-- The test prints every section name in the console so you can see what executed.
